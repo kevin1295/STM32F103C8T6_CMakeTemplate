@@ -1,0 +1,21 @@
+# ninja log v5
+391	538	1737637728068901900	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/startup_stm32f103xb.s.obj	56e4b54f80c096d3
+384	1419	1737637728943551900	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/sysmem.c.obj	eba28c609d07b36a
+305	1566	1737637729091751800	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/gpio.c.obj	7adf8f4f7207207f
+313	1761	1737637729123760700	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/stm32f1xx_it.c.obj	491876793bae160a
+324	1801	1737637729116751900	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/stm32f1xx_hal_msp.c.obj	e1a7d5f2ea38999
+335	1824	1737637729282760400	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj	d18117101b3e4465
+374	1850	1737637729261759400	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj	4cd6be3f0aeac19b
+293	1880	1737637729338753500	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/main.c.obj	9e2be5db4e8dc0ea
+342	1905	1737637729338753500	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj	37640be9cd60fac2
+350	1937	1737637729369281300	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj	c478723e3f8d4f86
+353	1968	1737637729300751900	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj	8718118766a618dc
+356	1999	1737637729359280800	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj	66ecb91b3755435c
+362	2031	1737637729360289600	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj	d08c64a8ae093643
+364	2057	1737637729294760200	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj	ddae327b21aa7eb
+365	2084	1737637729357281000	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj	fd36f4d5e6e0aef8
+376	2111	1737637729349794900	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj	f0c6a594dd8f0b83
+379	2141	1737637729361280900	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj	356cabc50bce4a08
+380	2167	1737637729356288600	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/system_stm32f1xx.c.obj	fa95a60f9cc110
+387	2770	1737637730313625800	CMakeFiles/STM32F103C8T6_CMakeTemplate.dir/Core/Src/syscalls.c.obj	8d35eff0a8f27447
+2805	6765	1737637734225313500	STM32F103C8T6_CMakeTemplate.elf	4e5ec6aa4a2e7b55

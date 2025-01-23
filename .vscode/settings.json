@@ -1,0 +1,12 @@
+{
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/build/Debug",
+    ],
+    "VsCodeTaskButtons.tasks": [
+        {
+            "label": "Flash with OpenOCD",
+            "alignment": "left",
+            "tooltip": "Flash the current project using OpenOCD"
+        }
+    ]
+}
