@@ -4,7 +4,31 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Flash with OpenOCD",
+            "label": "Attach",
+            "type": "shell",
+            "command": "cd $CHIPF1 && ./attach.sh",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "Erase",
+            "type": "shell",
+            "command": "cd $CHIPF1 && ./flash_erase.sh",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "Flash with Daplink",
             "type": "shell",
             "command": "openocd",
             "args": [
@@ -26,6 +50,9 @@
             "group": {
                 "kind": "build",
                 "isDefault": true
+            },
+            "presentation": {
+                "panel": "shared"
             }
         }
     ]

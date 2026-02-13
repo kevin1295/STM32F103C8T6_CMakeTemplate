@@ -4,9 +4,19 @@
     ],
     "VsCodeTaskButtons.tasks": [
         {
-            "label": "Flash with OpenOCD",
-            "alignment": "left",
-            "tooltip": "Flash the current project using OpenOCD"
+            "label": "$(debug-disconnect) Attach",
+            "task": "Attach",
+            "tooltip": "Link Daplink to Chip"
+        },
+        {
+            "label": "$(notebook-delete-cell) Erase",
+            "task": "Erase",
+            "tooltip": "Erase the Chip using Daplink"
+        },
+        {
+            "label": "$(desktop-download) Flash",
+            "task": "Flash with Daplink",
+            "tooltip": "Flash the current project using Daplink"
         }
     ]
 }
